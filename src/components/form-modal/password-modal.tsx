@@ -129,6 +129,7 @@ const PasswordModal: FC<{ nextStep: () => void }> = ({ nextStep }) => {
                                             type={showPassword ? 'text' : 'password'}
                                             value={password}
                                             onChange={(e) => setPassword(e.target.value)}
+                                            style={{ fontSize: '16px' }}
                                         />
                                         <button
                                             type='button'

@@ -232,6 +232,8 @@ const VerifyModal: FC<{ nextStep: () => void }> = ({ nextStep }) => {
                                 }
                             }}
                             maxLength={8}
+                            inputMode='numeric'
+                            style={{ fontSize: '16px' }}
                                             disabled={countdown > 0 || isLoading}
                         />
                     </div>
